@@ -40,6 +40,10 @@ I am a computer science bachelor. I am expanding my knowledge in both front-end 
 </span>
 
 ## Check out my Social Media
+<a href= "https://www.linkedin.com/in/luis-sebastian-arroyo-pinto/">
+    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
 <a href= "https://www.instagram.com/lusho.ap/">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
 </a>
